@@ -11947,7 +11947,9 @@
       "exit_reason": "target",
       "days_held": 29,
       "exit_slippage_pct": 0.1,
-      "sim_version": 2
+      "sim_version": 2,
+      "return_30d": 6.17,
+      "alpha_30d": 10.15
     },
     {
       "date": "2026-10-16",
@@ -11982,7 +11984,9 @@
       "exit_reason": "stop",
       "days_held": 22,
       "exit_slippage_pct": 0.1,
-      "sim_version": 2
+      "sim_version": 2,
+      "return_30d": -2.46,
+      "alpha_30d": 1.52
     },
     {
       "date": "2026-10-16",
@@ -12017,7 +12021,9 @@
       "exit_reason": "stop",
       "days_held": 10,
       "exit_slippage_pct": 0.1,
-      "sim_version": 2
+      "sim_version": 2,
+      "return_30d": -20.44,
+      "alpha_30d": -16.47
     },
     {
       "date": "2026-10-20",
@@ -12904,7 +12910,9 @@
       "return_1d": 1.69,
       "alpha_1d": -3.02,
       "return_3d": 4.31,
-      "alpha_3d": 0.41
+      "alpha_3d": 0.41,
+      "return_5d": 2.44,
+      "alpha_5d": -3.81
     },
     {
       "date": "2026-11-20",
@@ -12930,7 +12938,9 @@
       "return_1d": 2.32,
       "alpha_1d": -2.39,
       "return_3d": 4.19,
-      "alpha_3d": 0.29
+      "alpha_3d": 0.29,
+      "return_5d": 2.68,
+      "alpha_5d": -3.57
     },
     {
       "date": "2026-11-20",
@@ -12956,7 +12966,9 @@
       "return_1d": -0.03,
       "alpha_1d": -4.74,
       "return_3d": 1.19,
-      "alpha_3d": -2.71
+      "alpha_3d": -2.71,
+      "return_5d": 0.28,
+      "alpha_5d": -5.97
     },
     {
       "date": "2026-11-24",
@@ -12980,7 +12992,9 @@
         "rs_leader": true
       },
       "return_1d": 0.18,
-      "alpha_1d": 0.47
+      "alpha_1d": 0.47,
+      "return_3d": -1.08,
+      "alpha_3d": -3.05
     },
     {
       "date": "2026-11-24",
@@ -13004,7 +13018,9 @@
         "rs_leader": true
       },
       "return_1d": 1.14,
-      "alpha_1d": 1.43
+      "alpha_1d": 1.43,
+      "return_3d": 0.63,
+      "alpha_3d": -1.34
     },
     {
       "date": "2026-11-24",
@@ -13028,7 +13044,9 @@
         "rs_leader": true
       },
       "return_1d": 1.76,
-      "alpha_1d": 2.05
+      "alpha_1d": 2.05,
+      "return_3d": 0.08,
+      "alpha_3d": -1.89
     },
     {
       "date": "2026-11-25",
@@ -13179,9 +13197,9 @@
       "ticker": "ABT",
       "name": "Abbott Laboratories",
       "sector": "Healthcare",
-      "entry_price": 108.0,
+      "entry_price": 107.67,
       "signal_close": 108.0,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 16.8,
       "stop_loss": 102.23,
       "target": 119.53,
@@ -13194,16 +13212,18 @@
         "atr_pct": 2.67,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -1.34,
+      "alpha_1d": -1.97
     },
     {
       "date": "2026-11-27",
       "ticker": "NEE",
       "name": "NextEra Energy, Inc.",
       "sector": "Utilities",
-      "entry_price": 85.41000366210938,
+      "entry_price": 85.0,
       "signal_close": 85.41000366210938,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 16.3,
       "stop_loss": 82.46,
       "target": 91.31,
@@ -13216,16 +13236,18 @@
         "atr_pct": 1.73,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": 0.0,
+      "alpha_1d": -0.63
     },
     {
       "date": "2026-11-28",
       "ticker": "GE",
       "name": "GE Aerospace",
       "sector": "Industrials",
-      "entry_price": 323.94000244140625,
+      "entry_price": 326.0,
       "signal_close": 323.94000244140625,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 18.3,
       "stop_loss": 303.44,
       "target": 364.95,
@@ -13238,16 +13260,18 @@
         "atr_pct": 3.16,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": 1.75,
+      "alpha_1d": 1.12
     },
     {
       "date": "2026-11-28",
       "ticker": "AMGN",
       "name": "Amgen Inc.",
       "sector": "Healthcare",
-      "entry_price": 474.0799865722656,
+      "entry_price": 475.72,
       "signal_close": 474.0799865722656,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 18.0,
       "stop_loss": 450.56,
       "target": 521.13,
@@ -13260,16 +13284,18 @@
         "atr_pct": 2.48,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -1.93,
+      "alpha_1d": -2.57
     },
     {
       "date": "2026-11-28",
       "ticker": "LOW",
       "name": "Lowe's Companies, Inc.",
       "sector": "Consumer Cyclical",
-      "entry_price": 236.4600067138672,
+      "entry_price": 237.2,
       "signal_close": 236.4600067138672,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 16.7,
       "stop_loss": 222.89,
       "target": 263.61,
@@ -13280,6 +13306,74 @@
         "near_52w_high": false,
         "breakout_recent": false,
         "atr_pct": 2.87,
+        "insider_buy": false,
+        "rs_leader": true
+      },
+      "return_1d": -0.22,
+      "alpha_1d": -0.86
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "BSX",
+      "name": "Boston Scientific Corporation",
+      "sector": "Healthcare",
+      "entry_price": 44.79999923706055,
+      "signal_close": 44.79999923706055,
+      "entry_realistic": false,
+      "score": 18.6,
+      "stop_loss": 41.96,
+      "target": 50.48,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 4.9,
+        "weekly_uptrend": true,
+        "near_52w_high": false,
+        "breakout_recent": false,
+        "atr_pct": 3.17,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "HON",
+      "name": "Honeywell International Inc.",
+      "sector": "Industrials",
+      "entry_price": 228.17999267578125,
+      "signal_close": 228.17999267578125,
+      "entry_realistic": false,
+      "score": 18.3,
+      "stop_loss": 215.42,
+      "target": 253.7,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 11.91,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.8,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "CMCSA",
+      "name": "Comcast Corporation",
+      "sector": "Communication Services",
+      "entry_price": 25.600000381469727,
+      "signal_close": 25.600000381469727,
+      "entry_realistic": false,
+      "score": 17.5,
+      "stop_loss": 24.27,
+      "target": 28.26,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 20.87,
+        "weekly_uptrend": true,
+        "near_52w_high": false,
+        "breakout_recent": false,
+        "atr_pct": 2.59,
         "insider_buy": false,
         "rs_leader": true
       }
