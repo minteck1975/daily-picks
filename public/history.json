@@ -13273,7 +13273,9 @@
       "exit_reason": "stop",
       "days_held": 4,
       "exit_slippage_pct": 0.1,
-      "sim_version": 2
+      "sim_version": 2,
+      "return_5d": -3.59,
+      "alpha_5d": -3.55
     },
     {
       "date": "2026-11-27",
@@ -13299,7 +13301,9 @@
       "return_1d": 0.0,
       "alpha_1d": -0.63,
       "return_3d": 2.96,
-      "alpha_3d": 1.47
+      "alpha_3d": 1.47,
+      "return_5d": 2.87,
+      "alpha_5d": 2.9
     },
     {
       "date": "2026-11-28",
@@ -13325,7 +13329,9 @@
       "return_1d": 1.75,
       "alpha_1d": 1.12,
       "return_3d": 3.73,
-      "alpha_3d": 2.24
+      "alpha_3d": 2.24,
+      "return_5d": 3.32,
+      "alpha_5d": 3.35
     },
     {
       "date": "2026-11-28",
@@ -13351,7 +13357,9 @@
       "return_1d": -1.93,
       "alpha_1d": -2.57,
       "return_3d": 1.9,
-      "alpha_3d": 0.4
+      "alpha_3d": 0.4,
+      "return_5d": 2.02,
+      "alpha_5d": 2.06
     },
     {
       "date": "2026-11-28",
@@ -13377,7 +13385,9 @@
       "return_1d": -0.22,
       "alpha_1d": -0.86,
       "return_3d": -0.12,
-      "alpha_3d": -1.62
+      "alpha_3d": -1.62,
+      "return_5d": 0.98,
+      "alpha_5d": 1.02
     },
     {
       "date": "2026-12-01",
@@ -13401,7 +13411,9 @@
         "rs_leader": true
       },
       "return_1d": -1.2,
-      "alpha_1d": -1.22
+      "alpha_1d": -1.22,
+      "return_3d": 0.63,
+      "alpha_3d": 2.11
     },
     {
       "date": "2026-12-01",
@@ -13425,7 +13437,9 @@
         "rs_leader": true
       },
       "return_1d": 0.01,
-      "alpha_1d": -0.02
+      "alpha_1d": -0.02,
+      "return_3d": -0.46,
+      "alpha_3d": 1.03
     },
     {
       "date": "2026-12-01",
@@ -13449,7 +13463,9 @@
         "rs_leader": true
       },
       "return_1d": -0.29,
-      "alpha_1d": -0.31
+      "alpha_1d": -0.31,
+      "return_3d": -4.38,
+      "alpha_3d": -2.9
     },
     {
       "date": "2026-12-02",
@@ -13528,9 +13544,9 @@
       "ticker": "GE",
       "name": "GE Aerospace",
       "sector": "Industrials",
-      "entry_price": 339.4599914550781,
+      "entry_price": 341.44,
       "signal_close": 339.4599914550781,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 21.0,
       "stop_loss": 321.2,
       "target": 375.97,
@@ -13543,16 +13559,18 @@
         "atr_pct": 2.69,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -1.35,
+      "alpha_1d": 0.15
     },
     {
       "date": "2026-12-03",
       "ticker": "MCD",
       "name": "McDonald's Corporation",
       "sector": "Consumer Cyclical",
-      "entry_price": 281.0899963378906,
+      "entry_price": 285.06,
       "signal_close": 281.0899963378906,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 17.5,
       "stop_loss": 269.47,
       "target": 304.34,
@@ -13565,16 +13583,18 @@
         "atr_pct": 2.07,
         "insider_buy": true,
         "rs_leader": true
-      }
+      },
+      "return_1d": -0.15,
+      "alpha_1d": 1.35
     },
     {
       "date": "2026-12-03",
       "ticker": "MA",
       "name": "Mastercard Incorporated",
       "sector": "Financial Services",
-      "entry_price": 666.77001953125,
+      "entry_price": 673.86,
       "signal_close": 666.77001953125,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 16.0,
       "stop_loss": 639.8,
       "target": 720.71,
@@ -13587,7 +13607,9 @@
         "atr_pct": 2.02,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -0.86,
+      "alpha_1d": 0.64
     },
     {
       "date": "2026-12-04",
@@ -13651,6 +13673,72 @@
         "near_52w_high": true,
         "breakout_recent": false,
         "atr_pct": 1.88,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "RTX",
+      "name": "RTX Corporation",
+      "sector": "Industrials",
+      "entry_price": 206.25999450683594,
+      "signal_close": 206.25999450683594,
+      "entry_realistic": false,
+      "score": 21.0,
+      "stop_loss": 197.73,
+      "target": 223.31,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 10.63,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.07,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "VZ",
+      "name": "Verizon Communications Inc.",
+      "sector": "Communication Services",
+      "entry_price": 48.45000076293945,
+      "signal_close": 48.45000076293945,
+      "entry_realistic": false,
+      "score": 17.8,
+      "stop_loss": 46.38,
+      "target": 52.59,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 11.89,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.14,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "GILD",
+      "name": "Gilead Sciences, Inc.",
+      "sector": "Healthcare",
+      "entry_price": 174.9199981689453,
+      "signal_close": 174.9199981689453,
+      "entry_realistic": false,
+      "score": 16.1,
+      "stop_loss": 166.3,
+      "target": 192.17,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 15.98,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.47,
         "insider_buy": false,
         "rs_leader": true
       }
