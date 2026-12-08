@@ -12169,7 +12169,9 @@
       "exit_reason": "stop",
       "days_held": 18,
       "exit_slippage_pct": 0.1,
-      "sim_version": 2
+      "sim_version": 2,
+      "return_30d": -7.21,
+      "alpha_30d": -2.1
     },
     {
       "date": "2026-10-23",
@@ -12204,7 +12206,9 @@
       "exit_reason": "stop",
       "days_held": 20,
       "exit_slippage_pct": 0.1,
-      "sim_version": 2
+      "sim_version": 2,
+      "return_30d": -5.06,
+      "alpha_30d": 0.05
     },
     {
       "date": "2026-10-23",
@@ -12232,7 +12236,16 @@
       "return_3d": -0.09,
       "alpha_3d": -1.71,
       "return_5d": 1.11,
-      "alpha_5d": 1.67
+      "alpha_5d": 1.67,
+      "return_30d": 2.66,
+      "alpha_30d": 7.77,
+      "exit_date": "2026-12-07",
+      "exit_price": 521.64,
+      "exit_return": 2.56,
+      "exit_reason": "horizon",
+      "days_held": 30,
+      "exit_slippage_pct": 0.1,
+      "sim_version": 2
     },
     {
       "date": "2026-11-02",
@@ -13489,7 +13502,9 @@
         "rs_leader": true
       },
       "return_1d": 1.45,
-      "alpha_1d": 1.4
+      "alpha_1d": 1.4,
+      "return_3d": 2.26,
+      "alpha_3d": 4.66
     },
     {
       "date": "2026-12-02",
@@ -13513,7 +13528,9 @@
         "rs_leader": true
       },
       "return_1d": 0.71,
-      "alpha_1d": 0.65
+      "alpha_1d": 0.65,
+      "return_3d": 0.56,
+      "alpha_3d": 2.96
     },
     {
       "date": "2026-12-02",
@@ -13537,7 +13554,9 @@
         "rs_leader": true
       },
       "return_1d": 0.68,
-      "alpha_1d": 0.62
+      "alpha_1d": 0.62,
+      "return_3d": 0.17,
+      "alpha_3d": 2.57
     },
     {
       "date": "2026-12-03",
@@ -13616,9 +13635,9 @@
       "ticker": "DIS",
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
-      "entry_price": 129.9499969482422,
+      "entry_price": 131.38,
       "signal_close": 129.9499969482422,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 14.8,
       "stop_loss": 123.18,
       "target": 143.49,
@@ -13631,16 +13650,18 @@
         "atr_pct": 2.6,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": 1.19,
+      "alpha_1d": 2.14
     },
     {
       "date": "2026-12-04",
       "ticker": "ABNB",
       "name": "Airbnb, Inc.",
       "sector": "Consumer Cyclical",
-      "entry_price": 182.17999267578125,
+      "entry_price": 180.92,
       "signal_close": 182.17999267578125,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 12.8,
       "stop_loss": 169.84,
       "target": 206.87,
@@ -13653,16 +13674,18 @@
         "atr_pct": 3.39,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": 1.8,
+      "alpha_1d": 2.76
     },
     {
       "date": "2026-12-04",
       "ticker": "CME",
       "name": "CME Group Inc.",
       "sector": "Financial Services",
-      "entry_price": 317.0799865722656,
+      "entry_price": 322.84,
       "signal_close": 317.0799865722656,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 12.8,
       "stop_loss": 305.17,
       "target": 340.89,
@@ -13675,16 +13698,18 @@
         "atr_pct": 1.88,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -0.81,
+      "alpha_1d": 0.14
     },
     {
       "date": "2026-12-05",
       "ticker": "RTX",
       "name": "RTX Corporation",
       "sector": "Industrials",
-      "entry_price": 206.25999450683594,
+      "entry_price": 206.09,
       "signal_close": 206.25999450683594,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 21.0,
       "stop_loss": 197.73,
       "target": 223.31,
@@ -13697,16 +13722,18 @@
         "atr_pct": 2.07,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -1.42,
+      "alpha_1d": -0.47
     },
     {
       "date": "2026-12-05",
       "ticker": "VZ",
       "name": "Verizon Communications Inc.",
       "sector": "Communication Services",
-      "entry_price": 48.45000076293945,
+      "entry_price": 49.5,
       "signal_close": 48.45000076293945,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 17.8,
       "stop_loss": 46.38,
       "target": 52.59,
@@ -13719,16 +13746,18 @@
         "atr_pct": 2.14,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -1.58,
+      "alpha_1d": -0.62
     },
     {
       "date": "2026-12-05",
       "ticker": "GILD",
       "name": "Gilead Sciences, Inc.",
       "sector": "Healthcare",
-      "entry_price": 174.9199981689453,
+      "entry_price": 175.26,
       "signal_close": 174.9199981689453,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 16.1,
       "stop_loss": 166.3,
       "target": 192.17,
@@ -13740,6 +13769,74 @@
         "breakout_recent": false,
         "atr_pct": 2.47,
         "insider_buy": false,
+        "rs_leader": true
+      },
+      "return_1d": -1.09,
+      "alpha_1d": -0.14
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "CMCSA",
+      "name": "Comcast Corporation",
+      "sector": "Communication Services",
+      "entry_price": 25.15999984741211,
+      "signal_close": 25.15999984741211,
+      "entry_realistic": false,
+      "score": 19.8,
+      "stop_loss": 23.76,
+      "target": 27.96,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 16.0,
+        "weekly_uptrend": true,
+        "near_52w_high": false,
+        "breakout_recent": false,
+        "atr_pct": 2.78,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "IBM",
+      "name": "International Business Machines",
+      "sector": "Technology",
+      "entry_price": 268.0799865722656,
+      "signal_close": 268.0799865722656,
+      "entry_realistic": false,
+      "score": 17.5,
+      "stop_loss": 248.88,
+      "target": 306.49,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 10.84,
+        "weekly_uptrend": true,
+        "near_52w_high": false,
+        "breakout_recent": false,
+        "atr_pct": 3.58,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "MCD",
+      "name": "McDonald's Corporation",
+      "sector": "Consumer Cyclical",
+      "entry_price": 284.07000732421875,
+      "signal_close": 284.07000732421875,
+      "entry_realistic": false,
+      "score": 16.3,
+      "stop_loss": 272.39,
+      "target": 307.42,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 19.44,
+        "weekly_uptrend": true,
+        "near_52w_high": false,
+        "breakout_recent": false,
+        "atr_pct": 2.06,
+        "insider_buy": true,
         "rs_leader": true
       }
     }
