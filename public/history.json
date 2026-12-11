@@ -12525,7 +12525,14 @@
       "return_3d": -1.85,
       "alpha_3d": -5.18,
       "return_5d": -2.84,
-      "alpha_5d": -5.44
+      "alpha_5d": -5.44,
+      "exit_date": "2026-12-10",
+      "exit_price": 82.82,
+      "exit_return": -5.47,
+      "exit_reason": "stop",
+      "days_held": 23,
+      "exit_slippage_pct": 0.1,
+      "sim_version": 2
     },
     {
       "date": "2026-11-10",
@@ -13323,7 +13330,14 @@
       "return_3d": 2.96,
       "alpha_3d": 1.47,
       "return_5d": 2.87,
-      "alpha_5d": 2.9
+      "alpha_5d": 2.9,
+      "exit_date": "2026-12-10",
+      "exit_price": 82.38,
+      "exit_return": -3.09,
+      "exit_reason": "stop",
+      "days_held": 9,
+      "exit_slippage_pct": 0.1,
+      "sim_version": 2
     },
     {
       "date": "2026-11-28",
@@ -13547,7 +13561,14 @@
       "return_3d": 0.56,
       "alpha_3d": 2.96,
       "return_5d": -0.51,
-      "alpha_5d": 1.4
+      "alpha_5d": 1.4,
+      "exit_date": "2026-12-10",
+      "exit_price": 105.95,
+      "exit_return": -2.46,
+      "exit_reason": "stop",
+      "days_held": 6,
+      "exit_slippage_pct": 0.1,
+      "sim_version": 2
     },
     {
       "date": "2026-12-02",
@@ -13608,7 +13629,9 @@
       "return_1d": -1.35,
       "alpha_1d": 0.15,
       "return_3d": -1.97,
-      "alpha_3d": 0.03
+      "alpha_3d": 0.03,
+      "return_5d": -1.89,
+      "alpha_5d": 2.94
     },
     {
       "date": "2026-12-03",
@@ -13634,7 +13657,9 @@
       "return_1d": -0.15,
       "alpha_1d": 1.35,
       "return_3d": -0.6,
-      "alpha_3d": 1.41
+      "alpha_3d": 1.41,
+      "return_5d": -0.61,
+      "alpha_5d": 4.22
     },
     {
       "date": "2026-12-03",
@@ -13660,7 +13685,9 @@
       "return_1d": -0.86,
       "alpha_1d": 0.64,
       "return_3d": 0.53,
-      "alpha_3d": 2.53
+      "alpha_3d": 2.53,
+      "return_5d": -1.56,
+      "alpha_5d": 3.27
     },
     {
       "date": "2026-12-04",
@@ -13895,9 +13922,9 @@
       "ticker": "BMY",
       "name": "Bristol-Myers Squibb Company",
       "sector": "Healthcare",
-      "entry_price": 62.08000183105469,
+      "entry_price": 61.66,
       "signal_close": 62.08000183105469,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 18.1,
       "stop_loss": 58.76,
       "target": 68.72,
@@ -13910,16 +13937,18 @@
         "atr_pct": 2.67,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -1.07,
+      "alpha_1d": 1.86
     },
     {
       "date": "2026-12-09",
       "ticker": "GE",
       "name": "GE Aerospace",
       "sector": "Industrials",
-      "entry_price": 334.7099914550781,
+      "entry_price": 341.86,
       "signal_close": 334.7099914550781,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 16.8,
       "stop_loss": 316.01,
       "target": 372.1,
@@ -13932,16 +13961,18 @@
         "atr_pct": 2.79,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -2.01,
+      "alpha_1d": 0.93
     },
     {
       "date": "2026-12-09",
       "ticker": "CB",
       "name": "Chubb Limited",
       "sector": "Financial Services",
-      "entry_price": 378.92999267578125,
+      "entry_price": 368.88,
       "signal_close": 378.92999267578125,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 15.8,
       "stop_loss": 367.31,
       "target": 402.16,
@@ -13954,7 +13985,16 @@
         "atr_pct": 1.53,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -0.69,
+      "alpha_1d": 2.24,
+      "exit_date": "2026-12-10",
+      "exit_price": 366.94,
+      "exit_return": -0.53,
+      "exit_reason": "stop",
+      "days_held": 1,
+      "exit_slippage_pct": 0.1,
+      "sim_version": 2
     },
     {
       "date": "2026-12-10",
@@ -14018,6 +14058,72 @@
         "near_52w_high": true,
         "breakout_recent": false,
         "atr_pct": 2.66,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "HON",
+      "name": "Honeywell International Inc.",
+      "sector": "Industrials",
+      "entry_price": 227.16000366210938,
+      "signal_close": 227.16000366210938,
+      "entry_realistic": false,
+      "score": 14.0,
+      "stop_loss": 213.56,
+      "target": 254.36,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 12.51,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.99,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "sector": "Financial Services",
+      "entry_price": 663.3400268554688,
+      "signal_close": 663.3400268554688,
+      "entry_realistic": false,
+      "score": 12.7,
+      "stop_loss": 637.37,
+      "target": 715.28,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 17.6,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 1.96,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "sector": "Technology",
+      "entry_price": 439.1199951171875,
+      "signal_close": 439.1199951171875,
+      "entry_realistic": false,
+      "score": 12.2,
+      "stop_loss": 384.21,
+      "target": 548.94,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 20.22,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 6.25,
         "insider_buy": false,
         "rs_leader": true
       }
