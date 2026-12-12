@@ -12826,7 +12826,14 @@
       "return_3d": -0.18,
       "alpha_3d": 0.9,
       "return_5d": 1.53,
-      "alpha_5d": 3.38
+      "alpha_5d": 3.38,
+      "exit_date": "2026-12-11",
+      "exit_price": 80.63,
+      "exit_return": -4.15,
+      "exit_reason": "stop",
+      "days_held": 16,
+      "exit_slippage_pct": 0.1,
+      "sim_version": 2
     },
     {
       "date": "2026-11-19",
@@ -13713,7 +13720,9 @@
       "return_1d": 1.19,
       "alpha_1d": 2.14,
       "return_3d": 1.36,
-      "alpha_3d": 1.82
+      "alpha_3d": 1.82,
+      "return_5d": 0.24,
+      "alpha_5d": 3.37
     },
     {
       "date": "2026-12-04",
@@ -13739,7 +13748,9 @@
       "return_1d": 1.8,
       "alpha_1d": 2.76,
       "return_3d": 4.79,
-      "alpha_3d": 5.24
+      "alpha_3d": 5.24,
+      "return_5d": 4.8,
+      "alpha_5d": 7.93
     },
     {
       "date": "2026-12-04",
@@ -13765,7 +13776,9 @@
       "return_1d": -0.81,
       "alpha_1d": 0.14,
       "return_3d": 0.16,
-      "alpha_3d": 0.62
+      "alpha_3d": 0.62,
+      "return_5d": -2.54,
+      "alpha_5d": 0.59
     },
     {
       "date": "2026-12-05",
@@ -13791,7 +13804,9 @@
       "return_1d": -1.42,
       "alpha_1d": -0.47,
       "return_3d": -0.23,
-      "alpha_3d": 0.23
+      "alpha_3d": 0.23,
+      "return_5d": -0.02,
+      "alpha_5d": 3.11
     },
     {
       "date": "2026-12-05",
@@ -13817,7 +13832,9 @@
       "return_1d": -1.58,
       "alpha_1d": -0.62,
       "return_3d": -2.22,
-      "alpha_3d": -1.76
+      "alpha_3d": -1.76,
+      "return_5d": -3.17,
+      "alpha_5d": -0.04
     },
     {
       "date": "2026-12-05",
@@ -13843,7 +13860,16 @@
       "return_1d": -1.09,
       "alpha_1d": -0.14,
       "return_3d": -2.11,
-      "alpha_3d": -1.65
+      "alpha_3d": -1.65,
+      "return_5d": -5.15,
+      "alpha_5d": -2.02,
+      "exit_date": "2026-12-11",
+      "exit_price": 166.13,
+      "exit_return": -5.21,
+      "exit_reason": "stop",
+      "days_held": 5,
+      "exit_slippage_pct": 0.1,
+      "sim_version": 2
     },
     {
       "date": "2026-12-08",
@@ -13867,7 +13893,9 @@
         "rs_leader": true
       },
       "return_1d": -0.66,
-      "alpha_1d": -0.71
+      "alpha_1d": -0.71,
+      "return_3d": -3.55,
+      "alpha_3d": -0.91
     },
     {
       "date": "2026-12-08",
@@ -13891,7 +13919,9 @@
         "rs_leader": true
       },
       "return_1d": -0.32,
-      "alpha_1d": -0.37
+      "alpha_1d": -0.37,
+      "return_3d": -3.23,
+      "alpha_3d": -0.6
     },
     {
       "date": "2026-12-08",
@@ -13915,7 +13945,9 @@
         "rs_leader": true
       },
       "return_1d": -0.29,
-      "alpha_1d": -0.34
+      "alpha_1d": -0.34,
+      "return_3d": 0.24,
+      "alpha_3d": 2.87
     },
     {
       "date": "2026-12-09",
@@ -14001,9 +14033,9 @@
       "ticker": "VZ",
       "name": "Verizon Communications Inc.",
       "sector": "Communication Services",
-      "entry_price": 48.400001525878906,
+      "entry_price": 48.03,
       "signal_close": 48.400001525878906,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 16.8,
       "stop_loss": 46.17,
       "target": 52.87,
@@ -14016,16 +14048,18 @@
         "atr_pct": 2.31,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -0.21,
+      "alpha_1d": -0.46
     },
     {
       "date": "2026-12-10",
       "ticker": "RTX",
       "name": "RTX Corporation",
       "sector": "Industrials",
-      "entry_price": 205.6199951171875,
+      "entry_price": 206.01,
       "signal_close": 205.6199951171875,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 15.0,
       "stop_loss": 197.61,
       "target": 221.64,
@@ -14038,16 +14072,18 @@
         "atr_pct": 1.95,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": 0.01,
+      "alpha_1d": -0.24
     },
     {
       "date": "2026-12-10",
       "ticker": "LLY",
       "name": "Eli Lilly and Company",
       "sector": "Healthcare",
-      "entry_price": 1407.68994140625,
+      "entry_price": 1368.0,
       "signal_close": 1407.68994140625,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 15.0,
       "stop_loss": 1332.9,
       "target": 1557.28,
@@ -14060,7 +14096,9 @@
         "atr_pct": 2.66,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": 0.5,
+      "alpha_1d": 0.25
     },
     {
       "date": "2026-12-11",
@@ -14124,6 +14162,72 @@
         "near_52w_high": true,
         "breakout_recent": false,
         "atr_pct": 6.25,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "AMGN",
+      "name": "Amgen Inc.",
+      "sector": "Healthcare",
+      "entry_price": 472.32000732421875,
+      "signal_close": 472.32000732421875,
+      "entry_realistic": false,
+      "score": 13.5,
+      "stop_loss": 447.26,
+      "target": 522.44,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 10.84,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.65,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "PG",
+      "name": "Procter & Gamble Company (The)",
+      "sector": "Consumer Defensive",
+      "entry_price": 173.05999755859375,
+      "signal_close": 173.05999755859375,
+      "entry_realistic": false,
+      "score": 12.0,
+      "stop_loss": 168.21,
+      "target": 182.75,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 16.09,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": true,
+        "atr_pct": 1.4,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "LMT",
+      "name": "Lockheed Martin Corporation",
+      "sector": "Industrials",
+      "entry_price": 610.3400268554688,
+      "signal_close": 610.3400268554688,
+      "entry_realistic": false,
+      "score": 9.0,
+      "stop_loss": 583.82,
+      "target": 663.37,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 3.16,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.17,
         "insider_buy": false,
         "rs_leader": true
       }
