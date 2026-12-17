@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:32:16+00:00",
+  "generated_at": "2026-12-17T01:49:35+00:00",
   "market": "top100",
   "scanned": 0,
   "enriched": 0,
@@ -118,8 +118,8 @@
       "total": 0
     },
     "vix": {
-      "level": 24.24,
-      "day_change_pct": -1.5,
+      "level": 23.77,
+      "day_change_pct": -6.42,
       "regime": "normal"
     },
     "hyg": {
@@ -129,7 +129,7 @@
       "month_return": NaN
     },
     "fear_greed": {
-      "score": 22.1,
+      "score": 22.6,
       "rating": "extreme fear",
       "previous_close": 22.1,
       "previous_1_week": 27.9,
@@ -140,77 +140,77 @@
   "market_news": {
     "items": [
       {
-        "title": "Amazon expands 30-minute delivery service to 300 US locations",
-        "summary": "The expanded footprint covers major metropolitan areas including Los Angeles, Chicago, Houston, Miami, Washington, DC, and Nashville.",
-        "source": "Retail Insight Network",
-        "url": "https://www.retail-insight-network.com/news/amazon-30-minute-delivery-300-us-locations/",
-        "publish_time": 1797412071
+        "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+        "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
+        "source": "Investor's Business Daily",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+        "publish_time": 1797471916
       },
       {
-        "title": "Tom Lee Says Wall Street Is \u2018Over-Correcting\u2019 On Fed Rate Hike Fears \u2014 He Is Still \u2018Buying The AI Dip\u2019",
-        "summary": "Lee believes oil holding around $75 a barrel and fading tariff effects could help bring inflation closer to 2% in 2027.",
-        "source": "Stocktwits",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-wall-street-over-correcting-fed-rate-hike-fears-still-buying-ai-dip/cNdG2zBRaRu",
-        "publish_time": 1797412022
+        "title": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
+        "summary": "Google renews and expands its Rincon Center office lease through 2038, occupying both San Francisco towers.",
+        "source": "Bisnow",
+        "url": "https://www.bisnow.com/news/san-francisco/office/google-locks-in-519k-sf-in-financial-district-office-complex",
+        "publish_time": 1797470496
       },
       {
-        "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
-        "summary": "This year's loss looks a lot more like 2010's than 2022's, and what followed those two years was very different.",
-        "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/",
-        "publish_time": 1797412022
+        "title": "BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600",
+        "summary": "BTIG's Jonathan Krinsky says an S&P 500 bottom is not in yet, with an April price gap near 6,600 still to be filled.",
+        "source": "BeInCrypto",
+        "url": "https://beincrypto.com/sp-500-bottom-krinsky-6600-target/?utm_source=yahoo&utm_medium=syndication",
+        "publish_time": 1797469500
       },
       {
-        "title": "Google Unveils New Flow Agent to Expand AI Video Creation",
-        "summary": "The new feature allows users to create and edit AI-generated videos lasting up to 60 seconds.",
-        "source": "GuruFocus.com",
-        "url": "https://finance.yahoo.com/technology/ai/articles/google-unveils-flow-agent-expand-090126699.html",
-        "publish_time": 1797411686
+        "title": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
+        "summary": "Buying now and swapping later sounds like a safe bet. The return dates say otherwise, with one exception.",
+        "source": "TheStreet",
+        "url": "https://www.thestreet.com/retail/iphone-18-shoppers-have-a-jan-8-problem-with-apple",
+        "publish_time": 1797469380
       },
       {
-        "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case",
-        "summary": "An Indian court temporarily halts proceedings over alleged violations of foreign investment rules.",
-        "source": "GuruFocus.com",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html",
-        "publish_time": 1797411661
+        "title": "How Mamdani\u2019s Amazon Delivery Bill Could Reverberate Across America",
+        "summary": "The law tying the tech giant more closely to the drivers who wear its blue vests would likely be the first of many, say both fans and critics.",
+        "source": "The Wall Street Journal",
+        "url": "https://www.wsj.com/business/retail/new-york-amazon-delivery-bill-america-5c0af75b?siteid=yhoof2&yptr=yahoo",
+        "publish_time": 1797469200
       },
       {
-        "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
-        "summary": "The Pentagon is seeking the funds mainly for compute to support AI used in combat operations, intelligence collection and analysis, The Washington Post reported.",
-        "source": "Stocktwits",
-        "url": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM",
-        "publish_time": 1797411374
-      },
-      {
-        "title": "European shares slide for 5th session to 2-week lows amid AI woes",
-        "summary": "Investing.com - European equities slid for a fifth consecutive session on Wednesday, sinking to a two-week low as deepening doubts over the durability of the artificial intelligence boom collided with sticky U.S. inflation data pointing to higher-for-longer interest rates.",
+        "title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
+        "summary": "Investing.com-- U.S. stock index futures rose on Wednesday evening after a sharp rebound in artificial intelligence stocks helped lift Wall Street from near eight-month lows.",
         "source": "Investing.com",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-5th-session-084149385.html",
-        "publish_time": 1797410509
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-upbeat-tech-004548022.html",
+        "publish_time": 1797468348
       },
       {
-        "title": "Asian stocks extend selling as traders eye more rate hikes",
-        "summary": "Asian stocks suffered another painful day of selling Wednesday as investors contemplated more interest rate hikes that could complicate already shaky confidence in the artificial intelligence boom.The Bank of Japan, Bank of England and European Central Bank are all forecast to li",
-        "source": "AFP",
-        "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html",
-        "publish_time": 1797409916
+        "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks \u2014 META, ANT, NVDA, AVGO In Focus",
+        "summary": "Anthropic PBC is reportedly in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp, Bloomberg reported.",
+        "source": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5",
+        "publish_time": 1797467659
       },
       {
-        "title": "Uber Is \u201cOne of the Most Misunderstood and Mispriced Names,\u201d per Eric Sheridan. At a Mid-Teens P/E, Time to Buy?",
-        "summary": "Key TakeawaysGoldman Sachs analyst Eric Sheridan believes investors are overestimating the near-term threat to Uber (UBER) from Alphabet (GOOG) and its Waymo business, as well as Tesla (TSLA). Uber\u2019s Delivery gross bookings rose 22% in the third quarter, while DoorDash (DASH) rep",
-        "source": "TIKR",
-        "url": "https://www.tikr.com/blog/uber-is-one-of-the-most-misunderstood-and-mispriced-names-per-eric-sheridan-at-a-mid-teens-p-e-time-to-buy?ref=yahoofinance&tlnk=yf-261216-4744g8ph",
-        "publish_time": 1797409819
+        "title": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+        "summary": "Tax-loss selling is about to loosen its grip on the market, according to one CNBC regular. But a bigger force may keep pushing stocks down after the calendar flips, and one IRS rule could quietly cost retirement savers.",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/16/the-sp-500-is-fighting-to-stay-positive-for-2026-and-joe-terranova-sees-one-source-of-selling-pressure-fading/",
+        "publish_time": 1797466069
       },
       {
-        "title": "Where Will Nvidia Stock Be in 3 Years?",
-        "summary": "The next phase of AI growth could be enormously lucrative for the chipmaker.",
-        "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/16/where-will-nvidia-stock-be-in-3-years/",
-        "publish_time": 1797409802
+        "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
+        "summary": "Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Information reported.",
+        "source": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2",
+        "publish_time": 1797465780
+      },
+      {
+        "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+        "summary": "A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came back to reach an all-time high.",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html",
+        "publish_time": 1797463314
       }
     ],
-    "overall_mood": 0.03,
-    "fetched_at": "2026-12-16T09:32:14+00:00"
+    "overall_mood": -0.08,
+    "fetched_at": "2026-12-17T01:49:33+00:00"
   }
 }
