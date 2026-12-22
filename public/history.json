@@ -12502,7 +12502,9 @@
       "exit_reason": "stop",
       "days_held": 14,
       "exit_slippage_pct": 0.1,
-      "sim_version": 2
+      "sim_version": 2,
+      "return_30d": -5.73,
+      "alpha_30d": -5.21
     },
     {
       "date": "2026-11-07",
@@ -12530,7 +12532,16 @@
       "return_3d": -0.79,
       "alpha_3d": -4.12,
       "return_5d": -1.81,
-      "alpha_5d": -4.4
+      "alpha_5d": -4.4,
+      "return_30d": 1.65,
+      "alpha_30d": 2.16,
+      "exit_date": "2026-12-21",
+      "exit_price": 281.26,
+      "exit_return": 1.54,
+      "exit_reason": "horizon",
+      "days_held": 30,
+      "exit_slippage_pct": 0.1,
+      "sim_version": 2
     },
     {
       "date": "2026-11-07",
@@ -12565,7 +12576,9 @@
       "exit_reason": "stop",
       "days_held": 23,
       "exit_slippage_pct": 0.1,
-      "sim_version": 2
+      "sim_version": 2,
+      "return_30d": -6.14,
+      "alpha_30d": -5.62
     },
     {
       "date": "2026-11-10",
@@ -14540,9 +14553,9 @@
       "ticker": "BSX",
       "name": "Boston Scientific Corporation",
       "sector": "Healthcare",
-      "entry_price": 45.34000015258789,
+      "entry_price": 44.95,
       "signal_close": 45.34000015258789,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 18.1,
       "stop_loss": 42.51,
       "target": 51.01,
@@ -14555,16 +14568,18 @@
         "atr_pct": 3.12,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": 1.31,
+      "alpha_1d": 0.75
     },
     {
       "date": "2026-12-18",
       "ticker": "PANW",
       "name": "Palo Alto Networks, Inc.",
       "sector": "Technology",
-      "entry_price": 465.989990234375,
+      "entry_price": 499.5,
       "signal_close": 465.989990234375,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 16.7,
       "stop_loss": 410.53,
       "target": 576.92,
@@ -14577,16 +14592,18 @@
         "atr_pct": 5.95,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -1.25,
+      "alpha_1d": -1.81
     },
     {
       "date": "2026-12-18",
       "ticker": "T",
       "name": "AT&T Inc.",
       "sector": "Communication Services",
-      "entry_price": 22.760000228881836,
+      "entry_price": 23.59,
       "signal_close": 22.760000228881836,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 16.3,
       "stop_loss": 21.51,
       "target": 25.4,
@@ -14599,16 +14616,18 @@
         "atr_pct": 2.74,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -0.08,
+      "alpha_1d": -0.65
     },
     {
       "date": "2026-12-19",
       "ticker": "ANET",
       "name": "Arista Networks, Inc.",
       "sector": "Technology",
-      "entry_price": 226.1999969482422,
+      "entry_price": 230.39,
       "signal_close": 226.1999969482422,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 18.5,
       "stop_loss": 203.76,
       "target": 271.08,
@@ -14621,16 +14640,18 @@
         "atr_pct": 4.96,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": 0.12,
+      "alpha_1d": -0.44
     },
     {
       "date": "2026-12-19",
       "ticker": "AMGN",
       "name": "Amgen Inc.",
       "sector": "Healthcare",
-      "entry_price": 475.5400085449219,
+      "entry_price": 472.53,
       "signal_close": 475.5400085449219,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 17.8,
       "stop_loss": 453.28,
       "target": 520.06,
@@ -14643,16 +14664,18 @@
         "atr_pct": 2.34,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -0.51,
+      "alpha_1d": -1.07
     },
     {
       "date": "2026-12-19",
       "ticker": "GE",
       "name": "GE Aerospace",
       "sector": "Industrials",
-      "entry_price": 339.44000244140625,
+      "entry_price": 341.46,
       "signal_close": 339.44000244140625,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 16.8,
       "stop_loss": 320.64,
       "target": 377.03,
@@ -14663,6 +14686,74 @@
         "near_52w_high": true,
         "breakout_recent": false,
         "atr_pct": 2.77,
+        "insider_buy": false,
+        "rs_leader": true
+      },
+      "return_1d": 2.27,
+      "alpha_1d": 1.71
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "VZ",
+      "name": "Verizon Communications Inc.",
+      "sector": "Communication Services",
+      "entry_price": 50.18000030517578,
+      "signal_close": 50.18000030517578,
+      "entry_realistic": false,
+      "score": 18.2,
+      "stop_loss": 48.0,
+      "target": 54.53,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 10.35,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.17,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Cyclical",
+      "entry_price": 391.5400085449219,
+      "signal_close": 391.5400085449219,
+      "entry_realistic": false,
+      "score": 18.0,
+      "stop_loss": 355.06,
+      "target": 464.5,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 9.82,
+        "weekly_uptrend": true,
+        "near_52w_high": false,
+        "breakout_recent": false,
+        "atr_pct": 4.66,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "RTX",
+      "name": "RTX Corporation",
+      "sector": "Industrials",
+      "entry_price": 205.41000366210938,
+      "signal_close": 205.41000366210938,
+      "entry_realistic": false,
+      "score": 17.5,
+      "stop_loss": 196.89,
+      "target": 222.45,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 8.9,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.07,
         "insider_buy": false,
         "rs_leader": true
       }
