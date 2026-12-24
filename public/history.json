@@ -14494,7 +14494,9 @@
       "return_1d": 1.23,
       "alpha_1d": 0.13,
       "return_3d": 6.05,
-      "alpha_3d": 0.42
+      "alpha_3d": 0.42,
+      "return_5d": 6.69,
+      "alpha_5d": 0.86
     },
     {
       "date": "2026-12-15",
@@ -14520,7 +14522,9 @@
       "return_1d": 0.62,
       "alpha_1d": -0.48,
       "return_3d": 3.93,
-      "alpha_3d": -1.71
+      "alpha_3d": -1.71,
+      "return_5d": 5.5,
+      "alpha_5d": -0.33
     },
     {
       "date": "2026-12-15",
@@ -14546,7 +14550,9 @@
       "return_1d": 0.03,
       "alpha_1d": -1.07,
       "return_3d": 2.62,
-      "alpha_3d": -3.02
+      "alpha_3d": -3.02,
+      "return_5d": 5.24,
+      "alpha_5d": -0.59
     },
     {
       "date": "2026-12-18",
@@ -14697,9 +14703,9 @@
       "ticker": "VZ",
       "name": "Verizon Communications Inc.",
       "sector": "Communication Services",
-      "entry_price": 50.18000030517578,
+      "entry_price": 50.64,
       "signal_close": 50.18000030517578,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 18.2,
       "stop_loss": 48.0,
       "target": 54.53,
@@ -14719,9 +14725,9 @@
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
       "sector": "Consumer Cyclical",
-      "entry_price": 391.5400085449219,
+      "entry_price": 391.62,
       "signal_close": 391.5400085449219,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 18.0,
       "stop_loss": 355.06,
       "target": 464.5,
@@ -14741,9 +14747,9 @@
       "ticker": "RTX",
       "name": "RTX Corporation",
       "sector": "Industrials",
-      "entry_price": 205.41000366210938,
+      "entry_price": 207.65,
       "signal_close": 205.41000366210938,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 17.5,
       "stop_loss": 196.89,
       "target": 222.45,

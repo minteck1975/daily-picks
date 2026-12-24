@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:28:45+00:00",
+  "generated_at": "2026-12-24T01:32:35+00:00",
   "market": "top100",
   "scanned": 0,
   "enriched": 0,
@@ -118,8 +118,8 @@
       "total": 0
     },
     "vix": {
-      "level": 17.35,
-      "day_change_pct": 2.06,
+      "level": 15.68,
+      "day_change_pct": -9.63,
       "regime": "normal"
     },
     "hyg": {
@@ -129,88 +129,88 @@
       "month_return": NaN
     },
     "fear_greed": {
-      "score": 44.1,
-      "rating": "fear",
-      "previous_close": 40.1,
-      "previous_1_week": 24.0,
-      "previous_1_month": 18.6,
-      "previous_1_year": 54.9
+      "score": 48.7,
+      "rating": "neutral",
+      "previous_close": 44.1,
+      "previous_1_week": 28.2,
+      "previous_1_month": 14.9,
+      "previous_1_year": 58.6
     }
   },
   "market_news": {
     "items": [
       {
-        "title": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
-        "summary": "Dec 22 (Reuters) - SpaceX completed the first full recovery of an orbital rocket on Tuesday with the landing of its Starship spacecraft in Texas a day after the rocket's booster made an identical touchdown, a breakthrough in Elon Musk's drive to cut \u200cthe cost of space launches wi",
-        "source": "Reuters",
-        "url": "https://uk.finance.yahoo.com/news/spacex-aims-cap-starship-flight-100521517.html",
-        "publish_time": 1797986801
-      },
-      {
-        "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
-        "summary": "Apple generated about $136.1 billion in free cash flow in its latest fiscal year, while Broadcom's revenue grew roughly 66.7%.",
+        "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+        "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
         "source": "Motley Fool",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/",
-        "publish_time": 1797986161
+        "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
+        "publish_time": 1798075202
       },
       {
-        "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
-        "summary": "The last time the iPhone maker finished first, it dropped to last the next year -- and its stock still soared.",
+        "title": "Why Seabridge Gold Was a Golden Stock on Wednesday",
+        "summary": "The company reported notable progress on the regulatory front for a major play in British Columbia.",
         "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/",
-        "publish_time": 1797986161
+        "url": "https://www.fool.com/investing/2026/12/23/why-seabridge-gold-was-a-golden-stock-on-wednesday/",
+        "publish_time": 1798074357
       },
       {
-        "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data \u2014 NVDA, SPCX, BAC, INFQ, COHR In Focus",
-        "summary": "S&P downgraded Nvidia\u2019s credit rating to AA-, and cautioned that additional rating cuts may follow over the next two years.",
+        "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
+        "summary": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia. Is another sell-off coming, or is this a buying opportunity?",
+        "source": "BeInCrypto",
+        "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication",
+        "publish_time": 1798072293
+      },
+      {
+        "title": "Why Hub Group Stock Dived by Almost 12% Today",
+        "summary": "Its accounting firm is stepping down, citing concerns over the company's conduct.",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/23/why-hub-group-stock-dived-by-almost-12-today/",
+        "publish_time": 1798072291
+      },
+      {
+        "title": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
+        "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
         "source": "Stocktwits",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi",
-        "publish_time": 1797985820
+        "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73",
+        "publish_time": 1798070599
       },
       {
-        "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn\u2019t stop for a semi truck, family\u2019s lawsuit alleges",
-        "summary": "The case puts renewed scrutiny on Tesla's safety claims and raises questions about what happens when passengers put their trust in driverless technology.",
-        "source": "Moneywise",
-        "url": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html",
-        "publish_time": 1797985800
+        "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+        "summary": "Ark\u2019s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S. urban roads by 2040.",
+        "source": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
+        "publish_time": 1798069160
       },
       {
-        "title": "Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment?",
-        "summary": "Apple (AAPL) is back in the spotlight after a strong 2026, with investors zeroing in on how its AI infused hardware launches, services push and disciplined spending tie into today\u2019s premium share price. Recent headlines around the foldable iPhone Duo launch, new Siri AI limits ti",
-        "source": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-fully-valued-ai-001312696.html",
-        "publish_time": 1797984792
-      },
-      {
-        "title": "Musk: \u201cThe Limiting Factor for AI Deployment Is Fundamentally Electrical Power.\u201d That\u2019s Good News for Tesla Energy",
-        "summary": "Key TakeawaysAt Davos in January, Elon Musk said electrical power is the limiting factor for AI deployment, and Tesla just built its 30,000th Megapack 2 XL. If Musk is right, Tesla\u2019s energy storage business sells into the AI buildout\u2019s tightest bottleneck.",
-        "source": "TIKR",
-        "url": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm",
-        "publish_time": 1797983416
-      },
-      {
-        "title": "What Makes Meta Platforms (META) One of the World\u2019s 10 Most Valuable Companies?",
-        "summary": "We just published a list of the 10 Most Valuable Companies in the World Right Now, and Meta Platforms, Inc. (NASDAQ:META) ranked 8th on this list. Technology\u2019s rise, fueled by artificial intelligence, digital services and demand for more computing power, has dominated stock marke",
+        "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+        "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders",
         "source": "Insider Monkey",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/makes-meta-platforms-meta-one-234503162.html",
-        "publish_time": 1797983103
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
+        "publish_time": 1798068080
       },
       {
-        "title": "'Immediately Contact': Trump Pitches 3 States as Data Center Hubs, Says They Have 'Everything Going'and Want Business",
-        "summary": "Quick Read President Donald Trump is urging data center developers to pursue projects in Alabama, Louisiana and West Virginia, saying the states are ready to support new investment. Major tech companies are already expanding in the region. Google has announced...",
-        "source": "Benzinga",
-        "url": "https://finance.yahoo.com/technology/articles/immediately-contact-trump-pitches-3-233007541.html",
-        "publish_time": 1797982207
+        "title": "Tesla buyers face surprising shift in year-end deals",
+        "summary": "Automakers are cutting electric vehicle incentives by nearly $5,000 just as Americans face record monthly car payments.",
+        "source": "TheStreet",
+        "url": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals",
+        "publish_time": 1798067820
       },
       {
-        "title": "5 Most Valuable Companies in the World Right Now",
-        "summary": "Technology\u2019s rise, fueled by artificial intelligence, digital services and demand for more computing power, has dominated stock market performance over the past decade, leading to a reshuffling among the world\u2019s biggest listed companies with winners and losers. A decade ago there",
-        "source": "Insider Monkey",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html",
-        "publish_time": 1797981390
+        "title": "ChatGPT faces backlash over a change to its $20 subscription",
+        "summary": "Frustrated subscribers are questioning what they\u2019re paying for.",
+        "source": "TheStreet",
+        "url": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription",
+        "publish_time": 1798066020
+      },
+      {
+        "title": "Sell iShares Tech ETF (IGM) 15% Below Its High?",
+        "summary": "The iShares Expanded Tech Sector ETF (IGM), a fund of mostly US tech companies, still sits more than 15% below its high of early October. Owners with a big part of their savings in it are asking whether to sell before it drops further. The fund's own record gives no clear signal ",
+        "source": "Trefis",
+        "url": "https://www.trefis.com/stock/igm/articles/638058/ishares-tech-etf-igm-15-below-its-high-sell-now/2026-12-23",
+        "publish_time": 1798065900
       }
     ],
-    "overall_mood": 0.29,
-    "fetched_at": "2026-12-23T01:28:43+00:00"
+    "overall_mood": -0.37,
+    "fetched_at": "2026-12-24T01:32:33+00:00"
   }
 }
