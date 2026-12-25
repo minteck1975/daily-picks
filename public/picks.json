@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:32:35+00:00",
+  "generated_at": "2026-12-25T01:26:19+00:00",
   "market": "top100",
   "scanned": 0,
   "enriched": 0,
@@ -118,9 +118,9 @@
       "total": 0
     },
     "vix": {
-      "level": 15.68,
-      "day_change_pct": -9.63,
-      "regime": "normal"
+      "level": 14.82,
+      "day_change_pct": -5.48,
+      "regime": "complacent"
     },
     "hyg": {
       "price": NaN,
@@ -129,88 +129,88 @@
       "month_return": NaN
     },
     "fear_greed": {
-      "score": 48.7,
+      "score": 54.3,
       "rating": "neutral",
-      "previous_close": 44.1,
-      "previous_1_week": 28.2,
-      "previous_1_month": 14.9,
-      "previous_1_year": 58.6
+      "previous_close": 48.7,
+      "previous_1_week": 37.4,
+      "previous_1_month": 11.0,
+      "previous_1_year": 58.0
     }
   },
   "market_news": {
     "items": [
       {
-        "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-        "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
-        "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
-        "publish_time": 1798075202
-      },
-      {
-        "title": "Why Seabridge Gold Was a Golden Stock on Wednesday",
-        "summary": "The company reported notable progress on the regulatory front for a major play in British Columbia.",
-        "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/23/why-seabridge-gold-was-a-golden-stock-on-wednesday/",
-        "publish_time": 1798074357
-      },
-      {
-        "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
-        "summary": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia. Is another sell-off coming, or is this a buying opportunity?",
-        "source": "BeInCrypto",
-        "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication",
-        "publish_time": 1798072293
-      },
-      {
-        "title": "Why Hub Group Stock Dived by Almost 12% Today",
-        "summary": "Its accounting firm is stepping down, citing concerns over the company's conduct.",
-        "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/23/why-hub-group-stock-dived-by-almost-12-today/",
-        "publish_time": 1798072291
-      },
-      {
-        "title": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
-        "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
-        "source": "Stocktwits",
-        "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73",
-        "publish_time": 1798070599
-      },
-      {
-        "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
-        "summary": "Ark\u2019s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S. urban roads by 2040.",
-        "source": "Stocktwits",
-        "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
-        "publish_time": 1798069160
-      },
-      {
-        "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
-        "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders",
-        "source": "Insider Monkey",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
-        "publish_time": 1798068080
-      },
-      {
-        "title": "Tesla buyers face surprising shift in year-end deals",
-        "summary": "Automakers are cutting electric vehicle incentives by nearly $5,000 just as Americans face record monthly car payments.",
+        "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+        "summary": "A new law could end the endless loop of unhelpful AI customer service.",
         "source": "TheStreet",
-        "url": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals",
-        "publish_time": 1798067820
+        "url": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
+        "publish_time": 1798156800
       },
       {
-        "title": "ChatGPT faces backlash over a change to its $20 subscription",
-        "summary": "Frustrated subscribers are questioning what they\u2019re paying for.",
-        "source": "TheStreet",
-        "url": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription",
-        "publish_time": 1798066020
+        "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+        "summary": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
+        "source": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+        "publish_time": 1798156081
       },
       {
-        "title": "Sell iShares Tech ETF (IGM) 15% Below Its High?",
-        "summary": "The iShares Expanded Tech Sector ETF (IGM), a fund of mostly US tech companies, still sits more than 15% below its high of early October. Owners with a big part of their savings in it are asking whether to sell before it drops further. The fund's own record gives no clear signal ",
-        "source": "Trefis",
-        "url": "https://www.trefis.com/stock/igm/articles/638058/ishares-tech-etf-igm-15-below-its-high-sell-now/2026-12-23",
-        "publish_time": 1798065900
+        "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength \u2014 Says Hyperscaler Capex Is The Next Catalyst",
+        "summary": "\u201cI think chip stocks are way oversold relative to our view of where fundamentals and the AI buildout is going to be,\u201d Ives said in an appearance on CNBC.",
+        "source": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM",
+        "publish_time": 1798154837
+      },
+      {
+        "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+        "summary": "Anthropic's remarkable run on Wall Street continued Thursday, with shares reaching fresh highs as investors weighed the company's rapid rise and extraordinary valuation.",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+        "publish_time": 1798150122
+      },
+      {
+        "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+        "summary": "Apple has enjoyed a fantastic year.",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
+        "publish_time": 1798149422
+      },
+      {
+        "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+        "summary": "Are you putting too many eggs in the tech stock basket without realizing it?",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/",
+        "publish_time": 1798149422
+      },
+      {
+        "title": "Musk Thinks Cybercab Could Hit \u201c200 Miles per Gallon Equivalent.\u201d That Widens Tesla\u2019s Robotaxi Cost Edge",
+        "summary": "Key TakeawaysTesla\u2019s Cybercab has an EPA rating of 176 MPGe, about 20% better than the Lucid Air Pure, and Elon Musk says 200 MPGe might be possible. At 200 MPGe, Cybercab\u2019s electricity cost would drop by about a third of a cent a mile, to about 2.",
+        "source": "TIKR",
+        "url": "https://www.tikr.com/blog/musk-thinks-cybercab-could-hit-200-miles-per-gallon-equivalent-that-widens-teslas-robotaxi-cost-edge?ref=yahoofinance&tlnk=yf-261224-vg39hqmv",
+        "publish_time": 1798148720
+      },
+      {
+        "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
+        "summary": "Alphabet (GOOGL) closed at $292.91 in the latest trading session, marking a +1.21% move from the prior day.",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html",
+        "publish_time": 1798148705
+      },
+      {
+        "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
+        "summary": "Alphabet Inc. (GOOG) closed at $289.2 in the latest trading session, marking a +1.3% move from the prior day.",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html",
+        "publish_time": 1798148705
+      },
+      {
+        "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
+        "summary": "In the closing of the recent trading day, Microsoft (MSFT) stood at $466.63, denoting a +1.4% move from the preceding trading day.",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html",
+        "publish_time": 1798148703
       }
     ],
-    "overall_mood": -0.37,
-    "fetched_at": "2026-12-24T01:32:33+00:00"
+    "overall_mood": 0.15,
+    "fetched_at": "2026-12-25T01:26:18+00:00"
   }
 }
