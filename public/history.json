@@ -14591,7 +14591,9 @@
       "return_1d": 1.31,
       "alpha_1d": 0.75,
       "return_3d": 3.52,
-      "alpha_3d": 2.55
+      "alpha_3d": 2.55,
+      "return_5d": 4.65,
+      "alpha_5d": 3.11
     },
     {
       "date": "2026-12-18",
@@ -14617,7 +14619,9 @@
       "return_1d": -1.25,
       "alpha_1d": -1.81,
       "return_3d": -0.58,
-      "alpha_3d": -1.55
+      "alpha_3d": -1.55,
+      "return_5d": 0.12,
+      "alpha_5d": -1.42
     },
     {
       "date": "2026-12-18",
@@ -14643,7 +14647,9 @@
       "return_1d": -0.08,
       "alpha_1d": -0.65,
       "return_3d": 2.5,
-      "alpha_3d": 1.53
+      "alpha_3d": 1.53,
+      "return_5d": 3.77,
+      "alpha_5d": 2.23
     },
     {
       "date": "2026-12-19",
@@ -14669,7 +14675,9 @@
       "return_1d": 0.12,
       "alpha_1d": -0.44,
       "return_3d": 0.63,
-      "alpha_3d": -0.34
+      "alpha_3d": -0.34,
+      "return_5d": 1.87,
+      "alpha_5d": 0.33
     },
     {
       "date": "2026-12-19",
@@ -14695,7 +14703,9 @@
       "return_1d": -0.51,
       "alpha_1d": -1.07,
       "return_3d": 0.29,
-      "alpha_3d": -0.68
+      "alpha_3d": -0.68,
+      "return_5d": 0.49,
+      "alpha_5d": -1.05
     },
     {
       "date": "2026-12-19",
@@ -14721,7 +14731,9 @@
       "return_1d": 2.27,
       "alpha_1d": 1.71,
       "return_3d": 4.28,
-      "alpha_3d": 3.31
+      "alpha_3d": 3.31,
+      "return_5d": 5.2,
+      "alpha_5d": 3.67
     },
     {
       "date": "2026-12-22",
@@ -14745,7 +14757,9 @@
         "rs_leader": true
       },
       "return_1d": 0.43,
-      "alpha_1d": -0.35
+      "alpha_1d": -0.35,
+      "return_3d": 1.36,
+      "alpha_3d": 0.01
     },
     {
       "date": "2026-12-22",
@@ -14769,7 +14783,9 @@
         "rs_leader": true
       },
       "return_1d": 0.61,
-      "alpha_1d": -0.17
+      "alpha_1d": -0.17,
+      "return_3d": -1.48,
+      "alpha_3d": -2.83
     },
     {
       "date": "2026-12-22",
@@ -14793,16 +14809,18 @@
         "rs_leader": true
       },
       "return_1d": 0.84,
-      "alpha_1d": 0.05
+      "alpha_1d": 0.05,
+      "return_3d": 1.25,
+      "alpha_3d": -0.1
     },
     {
       "date": "2026-12-26",
       "ticker": "T",
       "name": "AT&T Inc.",
       "sector": "Communication Services",
-      "entry_price": 24.440000534057617,
+      "entry_price": 24.47,
       "signal_close": 24.440000534057617,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 20.0,
       "stop_loss": 23.31,
       "target": 26.71,
@@ -14815,16 +14833,18 @@
         "atr_pct": 2.32,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": 0.04,
+      "alpha_1d": 0.26
     },
     {
       "date": "2026-12-26",
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
       "sector": "Consumer Cyclical",
-      "entry_price": 274.2099914550781,
+      "entry_price": 272.14,
       "signal_close": 274.2099914550781,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 18.5,
       "stop_loss": 261.95,
       "target": 298.72,
@@ -14837,16 +14857,18 @@
         "atr_pct": 2.23,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": 0.7,
+      "alpha_1d": 0.92
     },
     {
       "date": "2026-12-26",
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway Inc. New",
       "sector": "Financial Services",
-      "entry_price": 587.8400268554688,
+      "entry_price": 588.33,
       "signal_close": 587.8400268554688,
-      "entry_realistic": false,
+      "entry_realistic": true,
       "score": 18.1,
       "stop_loss": 572.05,
       "target": 619.42,
@@ -14859,6 +14881,74 @@
         "atr_pct": 1.34,
         "insider_buy": false,
         "rs_leader": false
+      },
+      "return_1d": 0.15,
+      "alpha_1d": 0.37
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "SPGI",
+      "name": "S&P Global Inc.",
+      "sector": "Financial Services",
+      "entry_price": 470.6000061035156,
+      "signal_close": 470.6000061035156,
+      "entry_realistic": false,
+      "score": 18.3,
+      "stop_loss": 452.08,
+      "target": 507.63,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 2.89,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 1.97,
+        "insider_buy": false,
+        "rs_leader": false
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "HON",
+      "name": "Honeywell International Inc.",
+      "sector": "Industrials",
+      "entry_price": 234.89999389648438,
+      "signal_close": 234.89999389648438,
+      "entry_realistic": false,
+      "score": 17.8,
+      "stop_loss": 224.74,
+      "target": 255.22,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 7.57,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.16,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "BSX",
+      "name": "Boston Scientific Corporation",
+      "sector": "Healthcare",
+      "entry_price": 47.040000915527344,
+      "signal_close": 47.040000915527344,
+      "entry_realistic": false,
+      "score": 16.5,
+      "stop_loss": 44.58,
+      "target": 51.96,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 8.87,
+        "weekly_uptrend": true,
+        "near_52w_high": false,
+        "breakout_recent": false,
+        "atr_pct": 2.62,
+        "insider_buy": false,
+        "rs_leader": true
       }
     }
   ]
