@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:55:29+00:00",
+  "generated_at": "2026-12-31T01:46:17+00:00",
   "market": "top100",
   "scanned": 0,
   "enriched": 0,
@@ -118,8 +118,8 @@
       "total": 0
     },
     "vix": {
-      "level": 15.55,
-      "day_change_pct": 0.78,
+      "level": 16.82,
+      "day_change_pct": 8.17,
       "regime": "normal"
     },
     "hyg": {
@@ -129,88 +129,88 @@
       "month_return": NaN
     },
     "fear_greed": {
-      "score": 49.2,
-      "rating": "neutral",
-      "previous_close": 52.3,
-      "previous_1_week": 48.9,
-      "previous_1_month": 29.5,
-      "previous_1_year": 47.9
+      "score": 44.4,
+      "rating": "fear",
+      "previous_close": 49.2,
+      "previous_1_week": 51.7,
+      "previous_1_month": 30.0,
+      "previous_1_year": 46.1
     }
   },
   "market_news": {
     "items": [
       {
-        "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
-        "summary": "By Rae Wee SINGAPORE, Dec 30 (Reuters) - Asian share markets fell on Wednesday, led by weakness in technology stocks as a spate of cyberattacks around the world stoked concerns over the durability of",
-        "source": "Reuters",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html",
-        "publish_time": 1798594391
+        "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
+        "summary": "The cybersecurity company Rapid7\u2019s collaboration with Nvidia comes as it attempts to revive revenue growth.",
+        "source": "TheStreet",
+        "url": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
+        "publish_time": 1798681020
       },
       {
-        "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
-        "summary": "In 2027, Nvidia stock has huge upside in a best-case scenario.",
-        "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/29/prediction-a-10000-investment-in-nvidia-right-now-could-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
-        "publish_time": 1798594321
+        "title": "Why Fervo Energy Stock At $17 Isn't A Bargain",
+        "summary": "When a stock falls by half, most owners start to wonder whether it has turned into a bargain. Fervo Energy closed at about $17 on Monday. That's more than 50% below where it first closed in May, even though the company said the same day that two more of its Utah power units were ",
+        "source": "Trefis",
+        "url": "https://www.trefis.com/stock/frvo/articles/639911/why-fervo-energy-stock-at-17-isn-t-a-bargain/2026-12-30",
+        "publish_time": 1798679664
       },
       {
-        "title": "Wednesday\u2019s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
-        "summary": "The minutes could reveal how fast Fed officials want to raise rates in 2027 and the factors impacting their decisions.",
-        "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/29/wednesdays-fed-minutes-could-set-the-tone-for-the-stock-market-heading-into-2027/",
-        "publish_time": 1798593602
-      },
-      {
-        "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-        "summary": "Investing.com-- U.S. stock futures were little changed on Tuesday evening after Wall Street ended lower for a second consecutive session, while investors looked ahead to fresh signals on the Federal Reserve\u2019s interest-rate outlook.",
-        "source": "Investing.com",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html",
-        "publish_time": 1798590900
-      },
-      {
-        "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: \u2018Big Corporations Are Scamming You\u2019",
-        "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect. Amazon reportedly received approximately $640 million in...",
-        "source": "Benzinga",
-        "url": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html",
-        "publish_time": 1798590606
-      },
-      {
-        "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford\u2019s Spot, Says Former Ford CEO",
-        "summary": "Speaking on CNBC about the global auto industry, Fields said automakers with broad hybrid lineups\u2014Toyota, Honda, and Hyundai\u2014have already gained U.S. share.",
-        "source": "Stocktwits",
-        "url": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
-        "publish_time": 1798590053
-      },
-      {
-        "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
-        "summary": "This tech giant is well-positioned to leverage the AI race to reach greater heights.",
-        "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
-        "publish_time": 1798590002
-      },
-      {
-        "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
-        "summary": "Twenty-eight analysts on average expect Tesla to deliver 481,871 vehicles in Q4, according to company-compiled estimates.",
-        "source": "Stocktwits",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW",
-        "publish_time": 1798589877
-      },
-      {
-        "title": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
-        "summary": "Vistra has delivered a very large 5 year share price gain, yet the recent pullback and fresh nuclear partnerships leave a simple question hanging over the stock. Are investors now paying a price that its current and expected earnings can reasonably carry. Over the past 5 years th",
+        "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman\u2019s 15 AI Predictions?",
+        "summary": "Microsoft (NasdaqGS:MSFT) AI chief Mustafa Suleyman outlined 15 predictions for artificial intelligence in 2027. His outlook includes AI systems that can outperform humans in many tasks and automate large parts of office work. Suleyman also highlighted potential medical breakthro",
         "source": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-looks-reasonable-001208735.html",
-        "publish_time": 1798589528
+        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html",
+        "publish_time": 1798679395
       },
       {
-        "title": "Why Fortinet Stock Was Up Today",
-        "summary": "A hack at Google is giving cybersecurity stocks a lift, and Fortinet was already on a tear.",
+        "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
+        "summary": "Nvidia (NasdaqGS:NVDA) CEO Jensen Huang is set to testify before Congress in a high profile hearing on artificial intelligence regulation. Huang will appear alongside several other major tech CEOs in a joint session focused on AI guardrails, cybersecurity and safety standards. La",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html",
+        "publish_time": 1798679364
+      },
+      {
+        "title": "Why Rubrik Stock Crushed the Market on Wednesday",
+        "summary": "Following news of hacking attempts on AI models, investors rushed to buy shares of cybersecurity companies.",
         "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/",
-        "publish_time": 1798588382
+        "url": "https://www.fool.com/investing/2026/12/30/why-rubrik-stock-crushed-the-market-on-wednesday/",
+        "publish_time": 1798677425
+      },
+      {
+        "title": "Elon Musk\u2019s Nvidia post misses a big 2027 stock warning",
+        "summary": "His brief X defense skips a bigger test.",
+        "source": "TheStreet",
+        "url": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning",
+        "publish_time": 1798677420
+      },
+      {
+        "title": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up",
+        "summary": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts.",
+        "source": "TIKR",
+        "url": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx",
+        "publish_time": 1798677106
+      },
+      {
+        "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+        "summary": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and security reviews from Cisco that cover AI data centers and model acc",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html",
+        "publish_time": 1798675771
+      },
+      {
+        "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+        "summary": "Cramer's rule for new investors hasn't budged since 2019, but the fund behind it has quietly reshuffled its biggest bets. What does that simple starter choice really hold, and what risk hides inside it?",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/",
+        "publish_time": 1798675639
+      },
+      {
+        "title": "Why Cisco Stock Bumped Higher Today",
+        "summary": "There were reports of major hacking incidents against Google and Anthropic.",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/30/why-cisco-stock-bumped-higher-today/",
+        "publish_time": 1798675590
       }
     ],
-    "overall_mood": -0.01,
-    "fetched_at": "2026-12-30T01:55:28+00:00"
+    "overall_mood": -0.25,
+    "fetched_at": "2026-12-31T01:46:16+00:00"
   }
 }
