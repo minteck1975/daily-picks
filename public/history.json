@@ -14759,7 +14759,9 @@
       "return_1d": 0.43,
       "alpha_1d": -0.35,
       "return_3d": 1.36,
-      "alpha_3d": 0.01
+      "alpha_3d": 0.01,
+      "return_5d": 1.17,
+      "alpha_5d": 1.04
     },
     {
       "date": "2026-12-22",
@@ -14785,7 +14787,9 @@
       "return_1d": 0.61,
       "alpha_1d": -0.17,
       "return_3d": -1.48,
-      "alpha_3d": -2.83
+      "alpha_3d": -2.83,
+      "return_5d": -1.04,
+      "alpha_5d": -1.17
     },
     {
       "date": "2026-12-22",
@@ -14811,7 +14815,9 @@
       "return_1d": 0.84,
       "alpha_1d": 0.05,
       "return_3d": 1.25,
-      "alpha_3d": -0.1
+      "alpha_3d": -0.1,
+      "return_5d": 0.79,
+      "alpha_5d": 0.67
     },
     {
       "date": "2026-12-26",
@@ -14835,7 +14841,9 @@
         "rs_leader": true
       },
       "return_1d": 0.04,
-      "alpha_1d": 0.26
+      "alpha_1d": 0.26,
+      "return_3d": -1.06,
+      "alpha_3d": 0.37
     },
     {
       "date": "2026-12-26",
@@ -14859,7 +14867,9 @@
         "rs_leader": true
       },
       "return_1d": 0.7,
-      "alpha_1d": 0.92
+      "alpha_1d": 0.92,
+      "return_3d": -0.11,
+      "alpha_3d": 1.32
     },
     {
       "date": "2026-12-26",
@@ -14883,7 +14893,9 @@
         "rs_leader": false
       },
       "return_1d": 0.15,
-      "alpha_1d": 0.37
+      "alpha_1d": 0.37,
+      "return_3d": 0.52,
+      "alpha_3d": 1.95
     },
     {
       "date": "2026-12-29",
@@ -14905,7 +14917,9 @@
         "atr_pct": 1.97,
         "insider_buy": false,
         "rs_leader": false
-      }
+      },
+      "return_1d": -0.28,
+      "alpha_1d": 0.63
     },
     {
       "date": "2026-12-29",
@@ -14927,7 +14941,9 @@
         "atr_pct": 2.16,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -0.88,
+      "alpha_1d": 0.02
     },
     {
       "date": "2026-12-29",
@@ -14949,7 +14965,9 @@
         "atr_pct": 2.62,
         "insider_buy": false,
         "rs_leader": true
-      }
+      },
+      "return_1d": -1.46,
+      "alpha_1d": -0.55
     }
   ]
 }
