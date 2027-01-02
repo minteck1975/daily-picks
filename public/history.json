@@ -12724,7 +12724,9 @@
       "return_3d": -12.22,
       "alpha_3d": -6.39,
       "return_5d": -11.69,
-      "alpha_5d": -9.83
+      "alpha_5d": -9.83,
+      "return_30d": -9.57,
+      "alpha_30d": -8.33
     },
     {
       "date": "2026-11-17",
@@ -12759,7 +12761,9 @@
       "return_3d": 0.11,
       "alpha_3d": 5.93,
       "return_5d": 1.63,
-      "alpha_5d": 3.5
+      "alpha_5d": 3.5,
+      "return_30d": -0.8,
+      "alpha_30d": 0.43
     },
     {
       "date": "2026-11-17",
@@ -12794,7 +12798,9 @@
       "exit_slippage_pct": 0.1,
       "sim_version": 2,
       "return_5d": -3.29,
-      "alpha_5d": -1.43
+      "alpha_5d": -1.43,
+      "return_30d": -0.66,
+      "alpha_30d": 0.57
     },
     {
       "date": "2026-11-18",
@@ -14968,6 +14974,72 @@
       },
       "return_1d": -1.46,
       "alpha_1d": -0.55
+    },
+    {
+      "date": "2027-01-02",
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "sector": "Communication Services",
+      "entry_price": 703.1300048828125,
+      "signal_close": 703.1300048828125,
+      "entry_realistic": false,
+      "score": 18.5,
+      "stop_loss": 661.57,
+      "target": 786.24,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 14.85,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 2.96,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "ticker": "DHR",
+      "name": "Danaher Corporation",
+      "sector": "Healthcare",
+      "entry_price": 236.3300018310547,
+      "signal_close": 236.3300018310547,
+      "entry_realistic": false,
+      "score": 17.7,
+      "stop_loss": 228.03,
+      "target": 252.93,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 5.91,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 1.76,
+        "insider_buy": false,
+        "rs_leader": true
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "ticker": "SHOP",
+      "name": "Shopify Inc.",
+      "sector": "Technology",
+      "entry_price": 172.11000061035156,
+      "signal_close": 172.11000061035156,
+      "entry_realistic": false,
+      "score": 17.2,
+      "stop_loss": 155.65,
+      "target": 205.03,
+      "rr_ratio": 2.0,
+      "key_signals": {
+        "rs_vs_spy_30d": 22.52,
+        "weekly_uptrend": true,
+        "near_52w_high": true,
+        "breakout_recent": false,
+        "atr_pct": 4.78,
+        "insider_buy": false,
+        "rs_leader": true
+      }
     }
   ]
 }
